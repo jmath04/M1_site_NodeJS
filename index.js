@@ -37,7 +37,7 @@ app.get('/', function (req, res) {
     res.sendFile(path.join(__dirname, 'front', 'index.html'));
 });
 
-app.use(express.static(path.join(__dirname,'front')));
+//app.use(express.static(path.join(__dirname,'front')));
 
 app.post('/login', function (req, res) {
     const { username, password, manter } = req.body;
