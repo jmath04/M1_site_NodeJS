@@ -9,6 +9,10 @@ const users = [
     {
         username: 'joao',
         password: '123'
+    },
+    {
+        username: 'scheila',
+        password: '456'
     }
 ];
 
